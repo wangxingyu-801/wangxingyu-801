@@ -4,18 +4,18 @@
 
 ### 💼 Experience
 
-- 🔋 **Intern** @ SANY Renewable Energy — (2026.01–2026.06)
+- 🔋 **Intern** @ [SANY Renewable Energy](https://en.sanyre.com.cn/) — (2026.01–2026.06)
 - 💻 **Intern** @ Nanjing Ruiqinglian Technology Co., Ltd. — (2025.07–2025.09)
 - 📊 **Intern** @ Beijing Youxin Yuntong Technology Co., Ltd. — (2025.01–2025.03)
-- 🌐 **Intern** @ GitKash (Remote) — (2024.05–2024.12)
-- 🚀 **Intern** @ Beijing Lingyun Chuangxiang Technology Co., Ltd. — (2024.07–2024.09)
+- 🌐 **Intern** @ [GitKash](https://www.linkedin.com/company/gitkash/) (Remote) — (2024.05–2024.12)
+- 🚀 **Intern** @ [Beijing Lingyun Chuangxiang Technology Co., Ltd.](https://market.aliyun.com/store/3765744/info.html) — (2024.07–2024.09)
 
 ---
 
 ### 🎓 Education
 
-- ✅ **Master's in Transport and Geoinformation Technology** @ KTH Royal Institute of Technology (2026–2028)
-- ✅ **Bachelor's in Land Resource Management** @ Capital University of Economics and Business, China (2022–2026)
+- ✅ **Master's in Transport and Geoinformation Technology** @ [KTH Royal Institute of Technology](https://www.kth.se/en) (2026–2028)
+- ✅ **Bachelor's in Land Resource Management** @ [Capital University of Economics and Business](https://english.cueb.edu.cn/), China (2022–2026)
 
 ### 📬 Contact
 

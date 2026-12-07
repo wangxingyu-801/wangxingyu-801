@@ -17,6 +17,10 @@
 - ✅ **Master's in Transport and Geoinformation Technology** @ [KTH Royal Institute of Technology](https://www.kth.se/en) (2026–2028)
 - ✅ **Bachelor's in Land Resource Management** @ [Capital University of Economics and Business](https://english.cueb.edu.cn/), China (2022–2026)
 
+### 🚀 Featured Project
+
+- **ProspectFlow** — A web app for finding companies, reviewing sources, and organising potential customers with AI-assisted research. [Try the live app](https://nordic-prospect-ai.onrender.com/)
+
 ### 📬 Contact
 
 - 📧 **Email:** [xingyuw891@gmail.com](mailto:xingyuw891@gmail.com)

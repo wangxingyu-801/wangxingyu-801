@@ -1,16 +1,16 @@
-## Hi there 👋
+👋 Hi, I’m Xingyu Wang
 
-<!--
-**wangxingyu-801/wangxingyu-801** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💼 Experience
+·🔋 Intern @ SANY Renewable Energy — (2026.01–2026.06)
+·💻 Intern @ Nanjing Ruiqinglian Technology Co., Ltd. — (2025.07–2025.09)
+·📊 Intern @ Beijing Youxin Yuntong Technology Co., Ltd. — (2025.01–2025.03)
+·🌐 Intern @ GitKash (Remote) — (2024.05–2024.12)
+·🚀 Intern @ Beijing Lingyun Chuangxiang Technology Co., Ltd. — (2024.07–2024.09)
 
-Here are some ideas to get you started:
+🎓 Education
+·✅ Master's in Transport and Geoinformation Technology @ KTH Royal Institute of Technology (2026–2028)
+·✅ Bachelor's in Land Resource Management @ Capital University of Economics and Business, China (2022–2026)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📬 Contact
+·📧 Email: xingyuw891@gmail.com
+·💼 LinkedIn: www.linkedin.com/in/xingyuwang-kth
